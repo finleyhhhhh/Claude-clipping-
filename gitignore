@@ -1,0 +1,9 @@
+# secrets
+.env
+.env.*
+!.env.example
+# generated data
+runs/
+data/
+__pycache__/
+*.pyc
